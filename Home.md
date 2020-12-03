@@ -14,4 +14,4 @@ Viewport meta data: https://wordpress.stackexchange.com/questions/333585/my-webs
 
 CSS Reset on styles.css: https://blog.bitsrc.io/using-the-css-star-selector-to-zero-out-margins-and-paddings-bf4c074b83dc
 
-All other images: custom screen grabs, "coming soon image" and GIF creation by Jessie Krust
+All other images: custom screen grabs are from 'Helix' - a Syfy original, "coming soon image" and GIF creation by Jessie Krust
